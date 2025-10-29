@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+
+opencv-python
+ffmpeg-python
+
+openai-whisper
+torch==2.7.1
+torchaudio==2.7.1
+torchvision
+
+numpy
+Pillow
+
+google-generativeai
+
+python-multipart
